@@ -1,0 +1,38 @@
+.not-found-error-page {
+  /* Fill the whole screen height so the message can be
+     centered in the viewport instead of sitting at the
+     very top of the page. */
+  min-height: 100vh;
+
+  /* display: flex + align-items + justify-content is the
+     standard way to center a single item both vertically
+     and horizontally inside its container. */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding-left: 30px;
+  padding-right: 30px;
+
+  /* border-box makes the padding above count as part of
+     the 100vh height, otherwise the page would overflow
+     and create a scrollbar. */
+  box-sizing: border-box;
+
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  color: rgb(33, 33, 33);
+}
+
+@media (max-width: 575px) {
+  .not-found-error-page {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 450px) {
+  .not-found-error-page {
+    font-size: 24px;
+  }
+}

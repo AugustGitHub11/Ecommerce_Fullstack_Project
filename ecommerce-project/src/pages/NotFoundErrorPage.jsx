@@ -1,9 +1,12 @@
+import { Header } from '../components/Header';
 import './NotFoundErrorPage.css'
 
-export function NotFoundErrorPage() {
+export function NotFoundErrorPage({ cart }) {
     return (
         <>
-            <title>Page not found</title>
+            <title>404: Page not found</title>
+
+            <Header cart={cart} />
 
             <div className='not-found-error-page'>Page not found</div>
         </>

@@ -81,7 +81,7 @@ Runs on **http://localhost:3000**. On first start the database is seeded from `d
 In a second terminal:
 
 ```bash
-cd ecommerce-project
+cd ecommerce-frontend
 npm install
 npm run dev
 ```
@@ -113,7 +113,7 @@ Base URL: `http://localhost:3000`
 ## Testing
 
 ```bash
-cd ecommerce-project
+cd ecommerce-frontend
 npx vitest run        # single run
 npx vitest            # watch mode
 ```
@@ -132,7 +132,7 @@ Tests run in jsdom and use React Testing Library, asserting on rendered output a
 
 ```
 .
-├── ecommerce-project/          # React frontend
+├── ecommerce-frontend/         # React frontend
 │   ├── src/
 │   │   ├── components/         # Shared UI (Header)
 │   │   ├── pages/
